@@ -1,0 +1,16 @@
+{
+  "project": "RFT-Invariant-Battery",
+  "date": "2026-09-26",
+  "target_km": 10000,
+  "pack_density_Wh_per_kg": 1500,
+  "reserve_fraction": 0.1,
+  "degradation_fraction": 0.1,
+  "runs": 3,
+  "license_model": "RFT-QPU-Sierpinski Business 1.0 Proprietary License, adapted",
+  "status": "exploratory computational research",
+  "non_claims": [
+    "no experimental validation",
+    "no commercial battery claim",
+    "no patentability conclusion"
+  ]
+}

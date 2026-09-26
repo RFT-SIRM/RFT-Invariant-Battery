@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "RFT-Invariant-Battery"
+message: "Please cite the repository when using the research model or results."
+type: software
+authors:
+  - family-names: "Evgeny"
+    given-names: "Evgeny"
+    affiliation: "RFT-SIRM"
+year: 2026
+license: "Proprietary"
