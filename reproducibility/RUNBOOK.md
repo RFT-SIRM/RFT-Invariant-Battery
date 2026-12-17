@@ -14,7 +14,7 @@ python -m pip install pytest
 pytest -q
 ```
 
-Expected local test count: 22 passing tests (verified for v1.0.0).
+Expected local test count: 23 passing tests (verified for v1.0.0).
 
 ## Regenerate results
 

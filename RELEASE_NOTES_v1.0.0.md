@@ -34,4 +34,4 @@ python src/run_sweeps.py
 git diff --exit-code -- results/
 ```
 
-The release test suite contains **22 tests**. CI regenerates the results and checks that committed output files remain unchanged.
+The release test suite contains **23 tests**. CI regenerates the results and checks that committed output files remain unchanged.

@@ -10,6 +10,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from run_sweeps import write_csv  # noqa: E402
 from simulate import (  # noqa: E402
     InfeasiblePackError,
     PackSearchLimitError,
@@ -26,6 +27,12 @@ from sierpinski_graph import (  # noqa: E402
     spectral_diagnostics,
 )
 
+
+
+def test_csv_writer_uses_stable_lf_line_endings(tmp_path):
+    path = tmp_path / "stable.csv"
+    write_csv(path, ["value"], [{"value": "first"}, {"value": "second"}])
+    assert path.read_bytes() == b"value\nfirst\nsecond\n"
 
 def test_seeded_route_is_reproducible():
     a = make_route(1234, "baseline")

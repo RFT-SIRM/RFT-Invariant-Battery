@@ -52,7 +52,7 @@ pytest -q
 python src/run_sweeps.py
 ```
 
-`run_sweeps.py` regenerates the checked-in CSV and JSON results, including the near-threshold sensitivity table. The regression suite contains 22 tests. CI runs the same command and verifies that the generated files are unchanged.
+`run_sweeps.py` regenerates the checked-in CSV and JSON results, including the near-threshold sensitivity table. The regression suite contains 23 tests. CI runs the same command and verifies that the generated files are unchanged.
 
 ## Main files
 

@@ -28,7 +28,7 @@ RESULTS = ROOT / "results"
 def write_csv(path: pathlib.Path, fieldnames: list[str], rows: list[dict]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fieldnames)
+        writer = csv.DictWriter(stream, fieldnames=fieldnames, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -186,7 +186,7 @@ def main() -> None:
     manifest = {
         "project": "RFT-Invariant-Battery",
         "version": "1.0.0",
-        "generated_utc_date": "2026-12-17",
+        "generated_utc_date": "2026-12-18",
         "model": {
             "route_distance_km": 10000,
             "segment_distance_km": 1,
