@@ -1,16 +1,50 @@
 {
   "project": "RFT-Invariant-Battery",
-  "date": "2026-09-26",
-  "target_km": 10000,
-  "pack_density_Wh_per_kg": 1500,
-  "reserve_fraction": 0.1,
-  "degradation_fraction": 0.1,
-  "runs": 3,
-  "license_model": "RFT-QPU-Sierpinski Business 1.0 Proprietary License, adapted",
+  "version": "1.0.0",
+  "generated_utc_date": "2026-12-17",
+  "model": {
+    "route_distance_km": 10000,
+    "segment_distance_km": 1,
+    "reserve_fraction": 0.1,
+    "degradation_fraction": 0.1,
+    "pack_density_reference_Wh_per_kg": 1500,
+    "drive_efficiency": 0.92,
+    "regen_efficiency": 0.7,
+    "controller_hypothesis_distribution_surcharge": 0.06,
+    "controller_hypothesis_reduction": 0.25
+  },
+  "reference_runs": 3,
+  "route_ensemble_seeds_per_scenario": 20,
+  "route_ensemble_scenarios": [
+    "baseline",
+    "adverse",
+    "optimized"
+  ],
+  "sierpinski_graph_levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "near_threshold_multipliers": [
+    1.001,
+    1.01,
+    1.05,
+    1.1,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "solver_bracket_max_kWh": 1000000000.0,
   "status": "exploratory computational research",
   "non_claims": [
-    "no experimental validation",
-    "no commercial battery claim",
-    "no patentability conclusion"
+    "no experimentally validated battery chemistry",
+    "no experimentally validated invariant controller",
+    "no safety certification",
+    "no proof of a commercially viable 10000-km vehicle",
+    "no patentability or novelty conclusion",
+    "Sierpinski graph diagnostics are not battery material coefficients"
   ]
 }

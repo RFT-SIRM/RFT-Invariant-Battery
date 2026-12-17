@@ -1,6 +1,6 @@
 # RFT-Invariant-Battery — Business 1.0 Proprietary License
 
-Copyright © 2026 RFT-SIRM / Evgeny. All rights reserved.
+Copyright © 2026 Evgeny Zaprudnov / RFT-SIRM. All rights reserved.
 
 No license, assignment, sublicense, patent license, or commercial right is granted by publication of this repository unless expressly stated in a separate written agreement signed by the rights holder.
 

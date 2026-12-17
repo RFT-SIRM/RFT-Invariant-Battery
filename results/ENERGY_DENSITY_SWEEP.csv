@@ -1,0 +1,16 @@
+seed,scenario,pack_level_Wh_per_kg,status,required_pack_kWh,pack_mass_kg,route_energy_kWh
+1101,baseline,125,no_finite_solution,,,
+1101,baseline,150,no_finite_solution,,,
+1101,baseline,200,no_finite_solution,,,
+1101,baseline,250,no_finite_solution,,,
+1101,baseline,300,no_finite_solution,,,
+1101,baseline,350,no_finite_solution,,,
+1101,baseline,400,no_finite_solution,,,
+1101,baseline,406,no_finite_solution,,,
+1101,baseline,407,finite_solution,1978111.913575558,4860225.831880977,1602270.649996202
+1101,baseline,410,finite_solution,241832.324370136,589834.937488138,195884.182739810
+1101,baseline,450,finite_solution,20981.729268515,46626.065041146,16995.200707496
+1101,baseline,500,finite_solution,10892.510593915,21785.021187831,8822.933581071
+1101,baseline,750,finite_solution,4508.388147270,6011.184196360,3651.794399295
+1101,baseline,1000,finite_solution,3500.638925796,3500.638925796,2835.517529873
+1101,baseline,1500,finite_solution,2865.890843561,1910.593895707,2321.371583307
