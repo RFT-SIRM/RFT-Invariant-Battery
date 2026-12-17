@@ -1,10 +1,26 @@
 cff-version: 1.2.0
-title: "RFT-Invariant-Battery"
-message: "Please cite the repository when using the research model or results."
+message: "If you use this research software or its generated data, please cite this repository and the specific version."
+title: "RFT-Invariant-Battery: Vehicle-Energy Closure and Sierpiński Graph Diagnostics"
 type: software
+version: "1.0.0"
+repository-code: "https://github.com/RFT-SIRM/RFT-Invariant-Battery"
 authors:
-  - family-names: "Evgeny"
+  - family-names: "Zaprudnov"
     given-names: "Evgeny"
     affiliation: "RFT-SIRM"
-year: 2026
-license: "Proprietary"
+    orcid: "https://orcid.org/0009-0007-8052-390X"
+license-url: "https://github.com/RFT-SIRM/RFT-Invariant-Battery/blob/v1.0.0/LICENSE.md"
+keywords:
+  - battery energy storage
+  - vehicle energy model
+  - pack-mass feedback
+  - energy closure
+  - Sierpiński gasket
+  - combinatorial Laplacian
+  - reproducible computation
+abstract: >
+  Exploratory deterministic model for long-range vehicle-energy accounting
+  with battery-pack mass feedback, an explicit finite-solution threshold,
+  seeded scenario sweeps, and separate Sierpiński-gasket graph diagnostics.
+  It does not claim an experimentally validated battery, controller, safety
+  case or commercially feasible 10,000-km vehicle.

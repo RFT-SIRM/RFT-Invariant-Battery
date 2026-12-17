@@ -1,36 +1,40 @@
-# Patent-Oriented Technical Disclosure
+# Separate Patent-Oriented Technical Disclosure — Research Draft
 
-Technical disclosure for professional patent counsel review — not legal advice.
+**Status:** separate exploratory technical disclosure for professional patent counsel review. This document is not a patent application, legal opinion or final claim set. Its presence does not assert that a patent application has been filed or that a patent has been granted. No conclusion of novelty, inventive step or patentability is made.
 
 ## Working title
 
-Invariant-Gated Energy Storage and Battery State-Transition Control Architecture
+Invariant-Gated Modular Energy Storage State-Transition Architecture
 
 ## Technical field
 
-Battery management systems, energy storage, modular battery packs, power electronics, state estimation, fault handling, energy redistribution and deterministic control.
+Battery-management systems, modular energy storage, state estimation, power electronics, energy accounting and fault handling.
 
-## Core architecture
+## Candidate architecture
 
-A battery system maintains a structured state vector for each module and a global state. A controller evaluates a proposed transition against declared invariants before execution and verifies the resulting state afterward.
+A possible future implementation could represent each physical cell or module by a state vector containing measured or estimated:
+
+`SOC_i, SOH_i, T_i, R_i, V_i, I_i, P_i`
+
+A global state would include pack energy, power limits, thermal limits and topology status. A proposed charge, discharge, balancing, redistribution or isolation action would be evaluated against declared invariants and safety constraints before authorization. The post-action state would then be independently checked and recorded.
 
 Conceptually:
 
-`state → proposed transition → invariant gate → execution → post-state verification`
+`measure → estimate state → propose transition → validate invariants and limits → authorize / reject → execute → verify post-state → audit`
 
-## Candidate technical elements
+## Candidate elements requiring engineering definition
 
-A potential embodiment may combine:
-1. module-level state vectors;
-2. global energy-accounting invariants;
-3. thermal and resistance constraints;
-4. deterministic transition authorization;
-5. module isolation on failed validation;
-6. energy redistribution among admissible modules;
-7. post-transition verification;
-8. event/audit records;
-9. fault-injection and recovery logic.
+1. Module-level state estimation with uncertainty bounds.
+2. Global energy accounting and SOC consistency.
+3. Per-module current, voltage, temperature and resistance constraints.
+4. Deterministic transition authorization and rejection records.
+5. Safe module isolation after a validated fault condition.
+6. Constrained energy redistribution among admissible modules.
+7. Post-transition invariant verification and event audit trail.
+8. Fault-injection and recovery testing.
 
-## Important boundary
+## Current evidence boundary
 
-These are technical disclosure concepts, not final patent claims and not a conclusion that any claim is novel or patentable. Prior-art, novelty, inventive step/non-obviousness, enablement and jurisdictional requirements require professional review.
+The present repository has not implemented or validated this physical controller. Its `invariant_controller` flag is only a numerical sensitivity that reduces an assumed software surcharge. The Sierpiński graph is currently an unweighted abstract topology diagnostic, not a measured battery interconnect.
+
+No claim of technical novelty, inventive step, patentability, safety, manufacturability or commercial readiness is made. Professional prior-art, enablement, inventorship, ownership and jurisdictional review would be required before any filing or commercial representation.

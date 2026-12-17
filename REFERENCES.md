@@ -1,0 +1,8 @@
+# References
+
+1. International Energy Agency. *What Next for the Global Car Industry? An Energy Technology Perspectives Special Report*. Revised version, November 2025, Chapter 4, Figure 4.14, p. 122. The report gives 2025 pack-level energy-density values up to 255 Wh/kg for nickel-based batteries and 205 Wh/kg for LFP batteries. https://www.iea.org/reports/what-next-for-the-global-car-industry
+2. Rosenberger, N. et al. “Quantifying the State of the Art of Electric Powertrains in Battery Electric Vehicles: Comprehensive Analysis of the Tesla Model 3 on the Vehicle Level.” *World Electric Vehicle Journal* 15(6), 268 (18 June 2024). DOI: https://doi.org/10.3390/wevj15060268. The measured 2020 Tesla Model 3 SR+ LFP pack is reported at 126 Wh/kg (the cell is 176 Wh/kg and the module 162 Wh/kg), illustrating why pack-level and cell-level values must not be conflated.
+3. Natural Resources Canada. *Benchmarking the Canadian Battery Ecosystem*, Appendix B, “Battery Performance Metrics Descriptions.” This document distinguishes active-material, cell, module and pack energy density and explains why pack-level values are reduced by non-active system mass. https://natural-resources.canada.ca/funding-partnerships/benchmarking-canadian-battery-ecosystem
+4. RFT-SIRM. [Evgeny's Theorem](https://github.com/RFT-SIRM/Evgeny-Theorem) — formalized SU(2) spectral trace identities on Sierpiński-gasket graphs.
+5. RFT-SIRM. [Phi-Genesis](https://github.com/RFT-SIRM/Phi-Genesis) — signed/signless Sierpiński Laplacian, Schur recursion and least-eigenvalue convergence.
+6. RFT-SIRM. [RFT-QPU-Sierpinski](https://github.com/RFT-SIRM/RFT-QPU-Sierpinski) — SG2/SG3 quantum graph and exploratory hardware models.

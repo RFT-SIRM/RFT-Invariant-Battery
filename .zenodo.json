@@ -1,0 +1,23 @@
+{
+  "title": "RFT-Invariant-Battery: Vehicle-Energy Closure and Sierpiński Graph Diagnostics",
+  "upload_type": "software",
+  "description": "First public release of an exploratory, reproducible computational research package by Evgeny Zaprudnov (RFT-SIRM). It contains a synthetic 10,000-km longitudinal vehicle-energy model with battery-pack-mass feedback, an analytical route-specific finite-solution threshold, a distinct numerical search-limit status, seeded route and energy-density sweeps, a near-threshold capacity sweep, and separate unweighted Sierpiński-gasket graph diagnostics. The 1,500 Wh/kg reference input is a stress-test assumption, not a production-pack claim. The repository makes no claim of validated battery chemistry, physical BMS, experimental efficiency gain, safety certification, commercial 10,000-km feasibility, or patentability. The separate PATENT_SPEC.md is a technical disclosure draft for professional review, not a patent application or evidence that a patent has been filed or granted.",
+  "creators": [
+    {
+      "name": "Evgeny Zaprudnov",
+      "affiliation": "RFT-SIRM",
+      "orcid": "0009-0007-8052-390X"
+    }
+  ],
+  "keywords": [
+    "battery energy storage",
+    "vehicle energy model",
+    "pack-mass feedback",
+    "energy closure",
+    "Sierpiński gasket",
+    "combinatorial Laplacian",
+    "reproducible computation"
+  ],
+  "version": "1.0.0",
+  "notes": "Metadata prepared for a manual Zenodo software deposit. The repository uses a custom proprietary license, not an SPDX license identifier. Do not use automatic GitHub-to-Zenodo archiving for this release: Zenodo prioritizes .zenodo.json over CITATION.cff, and a non-recognized license may trigger the default CC-BY 4.0 license. In the manual Zenodo deposit, select Add custom before publishing and use the exact license text and URL in ZENODO_RELEASE_CHECKLIST.md."
+}
