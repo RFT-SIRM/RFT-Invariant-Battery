@@ -100,4 +100,12 @@ The software citation metadata is maintained in [`CITATION.cff`](CITATION.cff). 
 
 ## Release and archival record
 
-The first public release target is `v1.0.0`. The GitHub release and Zenodo archive are separate publication steps. Because this repository uses a custom non-SPDX proprietary license, use a manual Zenodo deposit and select **Add custom** before publishing; do not rely on automatic GitHub-to-Zenodo archiving. Follow [`ZENODO_RELEASE_CHECKLIST.md`](ZENODO_RELEASE_CHECKLIST.md). A DOI will be recorded here only after Zenodo actually issues it.
+The first public release is **v1.0.0**.
+
+**Zenodo version DOI:** [10.5281/zenodo.25345543](https://doi.org/10.5281/zenodo.25345543).
+
+The Zenodo record title is `RFT-Invariant-Battery: Vehicle-Energy Closure and Sierpiński Graph Diagnostics`; its creator is Evgeny Zaprudnov (ORCID `0009-0007-8052-390X`).
+
+The repository uses the custom **RFT-Invariant-Battery Business 1.0 Proprietary License**. Verify that the published Zenodo record carries this same custom license. Zenodo's default for open records is CC-BY 4.0, so the `Open` access label must not be mistaken for the software license. Published Zenodo metadata can be edited without issuing a new DOI; use **Edit → Add custom** if the record's license is not already the custom Business 1.0 license.
+
+See [`ZENODO_RELEASE_CHECKLIST.md`](ZENODO_RELEASE_CHECKLIST.md) for the exact custom-license title, URL and description.
