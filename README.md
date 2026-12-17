@@ -100,4 +100,4 @@ The software citation metadata is maintained in [`CITATION.cff`](CITATION.cff). 
 
 ## Release and archival record
 
-The first public release target is `v1.0.0`. The GitHub release and Zenodo archive are separate publication steps. The Zenodo record must carry the custom repository license, not a default CC-BY license; see [`ZENODO_RELEASE_CHECKLIST.md`](ZENODO_RELEASE_CHECKLIST.md). A DOI will be recorded here only after Zenodo actually issues it.
+The first public release target is `v1.0.0`. The GitHub release and Zenodo archive are separate publication steps. Because this repository uses a custom non-SPDX proprietary license, use a manual Zenodo deposit and select **Add custom** before publishing; do not rely on automatic GitHub-to-Zenodo archiving. Follow [`ZENODO_RELEASE_CHECKLIST.md`](ZENODO_RELEASE_CHECKLIST.md). A DOI will be recorded here only after Zenodo actually issues it.

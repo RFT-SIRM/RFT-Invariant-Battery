@@ -19,5 +19,5 @@
     "reproducible computation"
   ],
   "version": "1.0.0",
-  "notes": "Rights are governed by the custom proprietary license in LICENSE.md. Do not apply the default CC-BY license to the files. For the Zenodo record, select Add custom and enter the repository license title and URL before treating the deposit as complete."
+  "notes": "Metadata prepared for a manual Zenodo software deposit. The repository uses a custom proprietary license, not an SPDX license identifier. Do not use automatic GitHub-to-Zenodo archiving for this release: Zenodo prioritizes .zenodo.json over CITATION.cff, and a non-recognized license may trigger the default CC-BY 4.0 license. In the manual Zenodo deposit, select Add custom before publishing and use the exact license text and URL in ZENODO_RELEASE_CHECKLIST.md."
 }
